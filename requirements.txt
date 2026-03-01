@@ -1,0 +1,11 @@
+flask==3.0.0
+python-dotenv==1.0.0
+google-generativeai==0.3.2
+langchain-core
+langchain-google-genai
+langsmith
+flask-limiter==3.5.0
+PyPDF2==3.0.1
+python-docx==1.1.0
+Pillow>=10.3.0
+prometheus-client==0.19.0
